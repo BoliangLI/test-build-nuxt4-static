@@ -1,0 +1,1 @@
+{"name":"test-nuxt4-static","private":true,"scripts":{"build":"nuxt build"},"dependencies":{"nuxt":"^4.0.0","vue":"latest"}}
